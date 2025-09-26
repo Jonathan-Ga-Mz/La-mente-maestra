@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Mente Maestra</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Carátula / Portada -->
+  <section id="cover" class="view active">
+    <div class="cover-card">
+      <div class="logo">
+        <!-- SVG cerebro con engranes -->
+        <svg viewBox="0 0 200 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0%" stop-color="#5b9dff"/>
+              <stop offset="100%" stop-color="#00d4b3"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(20,10)">
+            <ellipse cx="80" cy="50" rx="70" ry="40" fill="url(#g1)" opacity="0.9"/>
+            <circle cx="45" cy="35" r="8" fill="#0f172a"/>
+            <circle cx="115" cy="55" r="8" fill="#0f172a"/>
+            <!-- engranes -->
+            <g transform="translate(140,20)">
+              <circle r="12" fill="#fff"/>
+              <g stroke="#0f172a" stroke-width="2">
+                <line x1="-12" y1="0" x2="-18" y2="0"/>
+                <line x1="12" y1="0" x2="18" y2="0"/>
+                <line x1="0" y1="-12" x2="0" y2="-18"/>
+                <line x1="0" y1="12" x2="0" y2="18"/>
+                <line x1="-8.5" y1="-8.5" x2="-13" y2="-13"/>
+                <line x1="8.5" y1="8.5" x2="13" y2="13"/>
+                <line x1="-8.5" y1="8.5" x2="-13" y2="13"/>
+                <line x1="8.5" y1="-8.5" x2="13" y2="-13"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <h1>La Mente Maestra</h1>
+      <p class="subtitle">Juego digital de pensamiento para 7 jugadores</p>
+      <button id="btnStart" class="btn primary">Comenzar</button>
+    </div>
+    <footer>La Mente Maestra</footer>
+  </section>
+
+  <!-- Configuración de jugadores -->
+  <section id="setup" class="view">
+    <div class="panel">
+      <h2>Configura tus jugadores</h2>
+      <p>Este juego está diseñado para <strong>7 jugadores</strong>. Personaliza sus nombres.</p>
+      <form id="playerForm"></form>
+      <div class="actions">
+        <button id="btnBackCover" class="btn ghost">Volver</button>
+        <button id="btnStartGame" class="btn primary">Iniciar Partida</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Juego -->
+  <section id="game" class="view">
+    <div class="topbar">
+      <div class="brand">🧠 La Mente Maestra</div>
+      <div class="round-info">Ronda: <span id="roundNum">1</span> / 15</div>
+      <div class="turn-info">Turno de: <span id="turnName">Jugador 1</span></div>
+    </div>
+
+    <div class="board-area">
+      <div id="board" class="board"></div>
+      <div class="right-panel">
+        <div class="dice-roulette">
+          <div class="dice-card">
+            <h3>Dado</h3>
+            <div id="dice" class="dice">🎲</div>
+            <button id="btnRoll" class="btn primary">Lanzar Dado</button>
+          </div>
+          <div class="roulette-card">
+            <h3>Ruleta</h3>
+            <div id="roulette" class="roulette">
+              <div class="pointer">▼</div>
+              <div class="wheel"></div>
+            </div>
+            <button id="btnSpin" class="btn" disabled>Girar Ruleta</button>
+          </div>
+        </div>
+        <div class="scores-card">
+          <h3>Marcadores</h3>
+          <ul id="scoreList" class="scores"></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-bar">
+      <button id="btnShowRules" class="btn ghost">Instrucciones</button>
+      <button id="btnRestart" class="btn danger">Reiniciar</button>
+    </div>
+  </section>
+
+  <!-- Modal de carta -->
+  <div id="cardModal" class="modal hidden">
+    <div class="modal-content">
+      <h3 id="cardTitle">Reto</h3>
+      <p id="cardQuestion"></p>
+      <div id="cardOptions" class="options"></div>
+      <div class="modal-actions">
+        <button id="btnSubmitAnswer" class="btn primary">Responder</button>
+        <button id="btnCloseCard" class="btn ghost">Cerrar</button>
+      </div>
+      <div id="cardFeedback" class="feedback"></div>
+    </div>
+  </div>
+
+  <!-- Modal reglas -->
+  <div id="rulesModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Instrucciones</h3>
+      <ol class="rules">
+        <li>El juego es para <strong>7 jugadores</strong>. Cada uno tiene un color y un peón.</li>
+        <li>En tu turno: <em>lanza el dado</em> y avanza. Si caes en una casilla especial, <em>gira la ruleta</em> para obtener un reto.</li>
+        <li>Responde la carta (opción múltiple). Si aciertas, ganas <strong>10 puntos</strong>. Si fallas, no sumas.</li>
+        <li>Las categorías son: <strong>Lógico</strong>, <strong>Memoria</strong>, <strong>Creatividad</strong>, <strong>Estrategia</strong>.</li>
+        <li>La partida termina cuando alguien alcanza <strong>50 puntos</strong> o al final de la <strong>Ronda 15</strong>.</li>
+      </ol>
+      <button id="btnCloseRules" class="btn primary">Entendido</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

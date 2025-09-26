@@ -1,0 +1,250 @@
+{
+  "Lógico": [
+    {
+      "category": "Lógico",
+      "question": "Si hoy es lunes, ¿qué día será pasado mañana?",
+      "options": [
+        "Martes",
+        "Miércoles",
+        "Jueves",
+        "Viernes"
+      ],
+      "answer": 2,
+      "points": 10
+    },
+    {
+      "category": "Lógico",
+      "question": "¿Cuánto es 1099 + 1?",
+      "options": [
+        "2000",
+        "1100",
+        "1101",
+        "10000"
+      ],
+      "answer": 1,
+      "points": 10
+    },
+    {
+      "category": "Lógico",
+      "question": "Un reloj marca las 3. ¿Cuántos grados hay entre la manecilla de la hora y la del minuto?",
+      "options": [
+        "0°",
+        "90°",
+        "180°",
+        "270°"
+      ],
+      "answer": 1,
+      "points": 10
+    },
+    {
+      "category": "Lógico",
+      "question": "Si un tren viaja a 60 km/h y recorre 120 km, ¿cuánto tiempo tarda?",
+      "options": [
+        "1 hora",
+        "2 horas",
+        "3 horas",
+        "4 horas"
+      ],
+      "answer": 1,
+      "points": 10
+    },
+    {
+      "category": "Lógico",
+      "question": "Si un triángulo tiene lados 3, 4 y 5, es…",
+      "options": [
+        "Escaleno",
+        "Isósceles",
+        "Equilátero",
+        "No es triángulo"
+      ],
+      "answer": 0,
+      "points": 10
+    }
+  ],
+  "Memoria": [
+    {
+      "category": "Memoria",
+      "question": "Recuerda: rojo, verde, azul. ¿Cuál fue el segundo color?",
+      "options": [
+        "Azul",
+        "Verde",
+        "Rojo",
+        "Amarillo"
+      ],
+      "answer": 1,
+      "points": 10
+    },
+    {
+      "category": "Memoria",
+      "question": "Recuerda: gato, sol, árbol. ¿Cuál NO estaba?",
+      "options": [
+        "Perro",
+        "Sol",
+        "Árbol",
+        "Gato"
+      ],
+      "answer": 0,
+      "points": 10
+    },
+    {
+      "category": "Memoria",
+      "question": "Recuerda: 3, 5, 3. ¿Qué número se repite?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "points": 10
+    },
+    {
+      "category": "Memoria",
+      "question": "Recuerda: luna, nube, lluvia. ¿Cuál fue el primero?",
+      "options": [
+        "Luna",
+        "Nube",
+        "Lluvia",
+        "Sol"
+      ],
+      "answer": 0,
+      "points": 10
+    },
+    {
+      "category": "Memoria",
+      "question": "Recuerda: taza, libro, mesa. ¿Cuál fue el tercero?",
+      "options": [
+        "Taza",
+        "Libro",
+        "Mesa",
+        "Silla"
+      ],
+      "answer": 2,
+      "points": 10
+    }
+  ],
+  "Creatividad": [
+    {
+      "category": "Creatividad",
+      "question": "Elige el uso más creativo para una botella vacía:",
+      "options": [
+        "Maceta pequeña",
+        "Solo basura",
+        "Nada",
+        "Paraguas"
+      ],
+      "answer": 0,
+      "points": 10
+    },
+    {
+      "category": "Creatividad",
+      "question": "¿Qué título es más original? (gato + lluvia + tren)",
+      "options": [
+        "El gato bajo la lluvia del tren",
+        "Trenes y gatos mojados",
+        "El maullido que frenó un tren",
+        "Diario de un paraguas"
+      ],
+      "answer": 2,
+      "points": 10
+    },
+    {
+      "category": "Creatividad",
+      "question": "¿Qué combinación es más inesperada?",
+      "options": [
+        "Helado + verano",
+        "Libro + biblioteca",
+        "Zapato + árbol",
+        "Agua + mar"
+      ],
+      "answer": 2,
+      "points": 10
+    },
+    {
+      "category": "Creatividad",
+      "question": "Completa: 'Si las ideas fueran globos...'",
+      "options": [
+        "volarían alto",
+        "se pincharían",
+        "no existen",
+        "saben a pizza"
+      ],
+      "answer": 0,
+      "points": 10
+    },
+    {
+      "category": "Creatividad",
+      "question": "¿Cuál objeto podría convertirse en juguete con menos cambios?",
+      "options": [
+        "Caja de cartón",
+        "Piedra",
+        "Lápiz",
+        "Taza"
+      ],
+      "answer": 0,
+      "points": 10
+    }
+  ],
+  "Estrategia": [
+    {
+      "category": "Estrategia",
+      "question": "Opción segura: +5 pts. Opción arriesgada: 50% de +15 pts. ¿Qué eliges?",
+      "options": [
+        "Segura (+5)",
+        "Arriesgada (50% +15)",
+        "Ninguna",
+        "Ceder turno"
+      ],
+      "answer": 0,
+      "points": 10
+    },
+    {
+      "category": "Estrategia",
+      "question": "Tienes 20 pts. ¿Qué conviene para alcanzar 50?",
+      "options": [
+        "Sumar de 10 en 10",
+        "Perder puntos",
+        "No jugar",
+        "Retroceder casillas"
+      ],
+      "answer": 0,
+      "points": 10
+    },
+    {
+      "category": "Estrategia",
+      "question": "Si el siguiente jugador es muy fuerte, ¿qué haces?",
+      "options": [
+        "Nada",
+        "Intento bloquear con carta especial",
+        "Le doy puntos",
+        "Termino la partida"
+      ],
+      "answer": 1,
+      "points": 10
+    },
+    {
+      "category": "Estrategia",
+      "question": "Elegir cooperar da +10 a ambos; competir da +0 a ambos. ¿Qué conviene?",
+      "options": [
+        "Cooperar",
+        "Competir",
+        "No jugar",
+        "Reiniciar"
+      ],
+      "answer": 0,
+      "points": 10
+    },
+    {
+      "category": "Estrategia",
+      "question": "¿Cuál es mejor al inicio?",
+      "options": [
+        "Arriesgar todo",
+        "Estrategia estable",
+        "No sumar",
+        "Regalar puntos"
+      ],
+      "answer": 1,
+      "points": 10
+    }
+  ]
+}
